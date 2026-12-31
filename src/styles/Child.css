@@ -4,6 +4,12 @@
     margin: 20px;
     border: 1px white dotted;
     border-radius: 5px;
+    cursor: pointer;
+}
+
+.fix-box:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
 }
 
 #master{
