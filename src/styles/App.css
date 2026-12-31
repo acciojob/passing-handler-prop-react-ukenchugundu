@@ -20,8 +20,11 @@ html, body {
     top: -15%;
 }
 
-.holder {
+.holder,
+.row {
     display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
     margin: auto;
     width: fit-content;
 }
@@ -35,6 +38,11 @@ button {
     margin: 14px 12px;
     cursor: pointer;
     border-radius: 4px;
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
 }
 
 .btn-blue {
